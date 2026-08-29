@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Goodnight, Lip 🤍</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      background: linear-gradient(135deg, #080808, #17121c, #080808);
+      color: white;
+      font-family: Georgia, serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .stars {
+      position: fixed;
+      inset: 0;
+      background-image:
+        radial-gradient(white 1px, transparent 1px),
+        radial-gradient(white 1px, transparent 1px);
+      background-size: 90px 90px, 140px 140px;
+      background-position: 20px 30px, 70px 90px;
+      opacity: 0.25;
+    }
+
+    .card {
+      position: relative;
+      width: 90%;
+      max-width: 500px;
+      padding: 40px 25px;
+      animation: muncul 2s ease;
+    }
+
+    .moon {
+      font-size: 45px;
+      margin-bottom: 25px;
+      animation: glow 3s infinite alternate;
+    }
+
+    h1 {
+      font-size: 42px;
+      font-weight: normal;
+      margin-bottom: 20px;
+    }
+
+    .line {
+      width: 60px;
+      height: 1px;
+      background: white;
+      opacity: 0.5;
+      margin: 0 auto 25px;
+    }
+
+    p {
+      font-size: 17px;
+      line-height: 1.8;
+      color: #ddd;
+    }
+
+    .love {
+      margin-top: 30px;
+      font-size: 18px;
+      color: #fff;
+    }
+
+    @keyframes muncul {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes glow {
+      from {
+        opacity: 0.6;
+        transform: scale(1);
+      }
+
+      to {
+        opacity: 1;
+        transform: scale(1.08);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="stars"></div>
+
+  <div class="card">
+
+    <div class="moon">☾</div>
+
+    <h1>Goodnight, Lip.</h1>
+
+    <div class="line"></div>
+
+    <p>
+      Sebelum kamu tidur, aku cuma mau bilang...
+      makasih udah hadir dan jadi bagian dari hari-hariku.
+      <br><br>
+      Istirahat yang cukup ya.
+      Jangan terlalu banyak mikir.
+      Malam ini biar semuanya tenang,
+      karena kamu pantas tidur dengan hati yang damai.
+      <br><br>
+      Semoga mimpi kamu malam ini indah.
+      Dan semoga besok kamu bangun
+      dengan senyum yang sama cantiknya.
+    </p>
+
+    <div class="love">
+      Goodnight, my favorite person. 🤍
+    </div>
+
+  </div>
+
+</body>
+</html>
